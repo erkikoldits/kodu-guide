@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kodu · Campo Belo</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Guest guide · Guia do hóspede">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* Guest guide for flat "Kodu": opened on a phone from a WhatsApp link, usually on the way from the airport.
+   Order = the order the guest needs things: get here, get in, Wi-Fi, the flat, the building, around, leaving. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1514);--ink:light-dark(#121816,#e9efed);--mut:light-dark(#54605d,#a5b5b0);--line:light-dark(#dfe5e3,#2a3533);--soft:light-dark(#f1f6f4,#18211f);--brand:light-dark(#0f5c4d,#63c9b2);--on:light-dark(#fff,#0f1514)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif}
+body:not(.en) [lang=en],body.en [lang=pt]{display:none!important}
+img{display:block;width:100%;object-fit:cover}
+h1,h2{line-height:1.12;letter-spacing:-.02em;margin:0;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(34px,9vw,52px)}
+h2{font-size:25px;margin-bottom:12px}
+a{color:var(--brand)}
+.top{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:8px 18px}
+.top b{font-weight:800;font-size:19px}
+.sw{display:flex;border:1.5px solid var(--brand);border-radius:99px;overflow:hidden}
+.sw button{font:600 15px Figtree,system-ui,sans-serif;border:0;background:none;color:var(--brand);min-width:52px;min-height:42px;cursor:pointer}
+.sw button[aria-pressed=true]{background:var(--brand);color:var(--on)}
+main{max-width:720px;margin:0 auto;padding:0 18px 56px}
+.hero img{height:clamp(190px,44vw,320px);border-radius:18px;margin:16px 0 20px}
+.hero p{margin:10px 0 0;color:var(--mut);max-width:56ch}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 0}
+.facts div{background:var(--soft);border-radius:14px;padding:13px 16px}
+.facts span{display:block;color:var(--mut);font-size:15px}
+.facts b{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+section{padding:30px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border:0}
+ul,ol{margin:0;padding-left:22px}
+li{margin:7px 0}
+li::marker{color:var(--brand);font-weight:600}
+.addr{font-weight:600;font-size:19px;margin:0 0 14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:99px;font:600 16px Figtree,system-ui,sans-serif;border:1.5px solid var(--brand);background:none;color:var(--brand);text-decoration:none;cursor:pointer}
+.btn.p{background:var(--brand);color:var(--on)}
+.pic{border-radius:16px;height:clamp(170px,40vw,280px);margin:0 0 16px}
+table{width:100%;border-collapse:collapse}
+td{padding:10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border:0}
+td:last-child{text-align:right;color:var(--mut);padding-left:14px}
+.em a{font-weight:800;font-size:19px}
+.note{color:var(--mut);margin:14px 0 0}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><b>Kodu</b><div class="sw" role="group" aria-label="Language"><button id="pt" aria-label="Português">PT</button><button id="en" aria-label="English">EN</button></div></header>
+<main>
+<div class="hero">
+  <img src="img/view.jpg" alt="" width="1400" height="1050">
+  <h1><span lang="pt">Bem-vindo ao Kodu</span><span lang="en">Welcome to Kodu</span></h1>
+  <p lang="pt">“Kodu” quer dizer “lar” em estoniano. Aqui está tudo o que você precisa para a sua estadia. Qualquer dúvida, responda à minha mensagem. Irene</p>
+  <p lang="en">“Kodu” means “home” in Estonian. Here is everything you need for your stay. Any question, just reply to my message. Irene</p>
+  <div class="facts">
+    <div><span>Check-in</span><b><span lang="pt" style="all:unset">a partir das 15h</span><span lang="en" style="all:unset">from 15:00</span></b></div>
+    <div><span>Check-out</span><b><span lang="pt" style="all:unset">até as 12h</span><span lang="en" style="all:unset">by 12:00</span></b></div>
+  </div>
+</div>
+
+<section>
+  <h2><span lang="pt">Como chegar</span><span lang="en">Getting here</span></h2>
+  <p class="addr" id="addr">Rua Henrique Fausto Lancellotti, 6333<br>Campo Belo, São Paulo, 04625-005</p>
+  <div class="btns">
+    <a class="btn p" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Henrique+Fausto+Lancellotti+6333+S%C3%A3o+Paulo" target="_blank" rel="noopener"><span lang="pt">Abrir no Google Maps</span><span lang="en">Open in Google Maps</span></a>
+    <button class="btn" id="copy"><span lang="pt">Copiar endereço</span><span lang="en">Copy address</span></button>
+  </div>
+  <ol lang="pt"><li>Vá à recepção, aberta 24 horas.</li><li>Diga que vai para o apartamento 2006 e mostre um documento com foto (RG ou passaporte).</li><li>A recepção entrega o cartão de acesso. O apartamento fica no 20º andar da torre ao lado, ligada à recepção.</li></ol>
+  <ol lang="en"><li>Go to the reception, open 24 hours.</li><li>Say you are staying in apartment 2006 and show a photo ID (passport).</li><li>Reception gives you the key card. The flat is on the 20th floor of the neighbouring tower, connected to the reception.</li></ol>
+  <p class="note" lang="pt">Chegou antes das 15h? A recepção pode guardar sua mala.</p>
+  <p class="note" lang="en">Arriving before 15:00? Reception can store your luggage.</p>
+</section>
+
+<section>
+  <h2>Wi-Fi</h2>
+  <p lang="pt" style="margin:0">Rede: <b>Suite 2006</b>. A senha está em uma mensagem separada que enviei para você. No apartamento há também um cartão com QR code: aponte a câmera e conecte.</p>
+  <p lang="en" style="margin:0">Network: <b>Suite 2006</b>. The password is in a separate message I sent you. There is also a printed QR code card in the flat: point your camera at it and connect.</p>
+</section>
+
+<section>
+  <h2><span lang="pt">No apartamento</span><span lang="en">In the flat</span></h2>
+  <img class="pic" src="img/flat.jpg" alt="" loading="lazy" width="900" height="600">
+  <ul lang="pt"><li><b>As tomadas são 220 V.</b> Confira se os seus aparelhos aceitam 220 V antes de ligar.</li><li>Ar-condicionado no quarto e na sala</li><li>Smart TV nova de 55"</li><li>Cozinha com cooktop de 2 bocas, micro-ondas, geladeira, louça e utensílios</li><li>Cortinas blackout no quarto, ferro de passar e secador de cabelo</li><li>Cama de solteiro extra no nicho da sala</li></ul>
+  <ul lang="en"><li><b>The sockets are 220 V.</b> Check that your devices accept 220 V before plugging in.</li><li>Air conditioning in the bedroom and living area</li><li>New 55" Smart TV</li><li>Kitchen with 2-burner cooktop, microwave, fridge, dishes and utensils</li><li>Blackout curtains in the bedroom, iron and hair dryer</li><li>Extra single bed in the living-area niche</li></ul>
+  <p class="note" lang="pt">O prédio faz uma limpeza básica por dia, entre 8h e 16h, de cerca de 20 minutos. A roupa de cama e as toalhas não são trocadas todos os dias. Precisa de algo? É só me escrever.</p>
+  <p class="note" lang="en">The building does a basic tidy once a day between 8:00 and 16:00, about 20 minutes. Bed linen and towels are not changed daily. Need something? Just message me.</p>
+</section>
+
+<section>
+  <h2><span lang="pt">No prédio</span><span lang="en">In the building</span></h2>
+  <img class="pic" src="img/pool.jpg" alt="" loading="lazy" width="900" height="600">
+  <ul lang="pt"><li>Piscina aquecida, coberta e ao ar livre</li><li>Sauna e academia</li><li>Quadra e jardim</li><li>Restaurante e bar</li><li>Estacionamento com manobrista: R$ 35 por dia, pago na recepção</li></ul>
+  <ul lang="en"><li>Heated pool, indoor and outdoor</li><li>Sauna and gym</li><li>Sports court and garden</li><li>Restaurant and bar</li><li>Valet parking: R$ 35 per day, paid at the reception</li></ul>
+</section>
+
+<section>
+  <h2><span lang="pt">Por perto</span><span lang="en">Nearby</span></h2>
+  <table lang="pt"><tr><td>Supermercado Assaí</td><td>5 min a pé</td></tr><tr><td>Extra Mercado</td><td>8 min a pé</td></tr><tr><td>Aeroporto de Congonhas</td><td>11 min a pé</td></tr><tr><td>Shopping Ibirapuera</td><td>cerca de 3 km</td></tr><tr><td>Parque Ibirapuera</td><td>cerca de 8 km</td></tr></table>
+  <table lang="en"><tr><td>Assaí supermarket</td><td>5 min walk</td></tr><tr><td>Extra Mercado (supermarket)</td><td>8 min walk</td></tr><tr><td>Congonhas Airport</td><td>11 min walk</td></tr><tr><td>Ibirapuera shopping mall</td><td>about 3 km</td></tr><tr><td>Ibirapuera Park</td><td>about 8 km</td></tr></table>
+  <p class="note" lang="pt">Metrô: a Linha 17-Ouro sai do Aeroporto de Congonhas. Veja os horários no Google Maps. Uber e 99 também funcionam bem.</p>
+  <p class="note" lang="en">Metro: Line 17-Gold leaves from Congonhas Airport. Check the times in Google Maps. Uber and 99 (local taxi app) also work well.</p>
+</section>
+
+<section>
+  <h2><span lang="pt">Regras da casa</span><span lang="en">House rules</span></h2>
+  <ul lang="pt"><li>Máximo de 3 hóspedes, todos cadastrados na recepção</li><li>Proibido fumar</li><li>Sem animais</li><li>Sem festas ou eventos</li><li>Silêncio das 22h às 8h</li></ul>
+  <ul lang="en"><li>Maximum 3 guests, all registered at the reception</li><li>No smoking</li><li>No pets</li><li>No parties or events</li><li>Quiet hours 22:00–8:00</li></ul>
+</section>
+
+<section>
+  <h2><span lang="pt">Na saída, até as 12h</span><span lang="en">Leaving, by 12:00</span></h2>
+  <ol lang="pt"><li>Desligue o ar-condicionado e feche a porta da varanda.</li><li>Deixe o lixo na lixeira e a louça na pia.</li><li>Entregue o cartão de acesso na recepção.</li></ol>
+  <ol lang="en"><li>Switch off the air conditioning and close the balcony door.</li><li>Leave rubbish in the bin and dishes in the sink.</li><li>Return the key card to the reception.</li></ol>
+  <p class="note" lang="pt">Quer guardar a mala depois do check-out? Pergunte na recepção.</p>
+  <p class="note" lang="en">Want to store luggage after check-out? Ask at the reception.</p>
+</section>
+
+<section class="em">
+  <h2><span lang="pt">Emergência</span><span lang="en">Emergency</span></h2>
+  <table><tr><td><span lang="pt">Ambulância (SAMU)</span><span lang="en">Ambulance (SAMU)</span></td><td><a href="tel:192">192</a></td></tr><tr><td><span lang="pt">Polícia</span><span lang="en">Police</span></td><td><a href="tel:190">190</a></td></tr><tr><td><span lang="pt">Bombeiros</span><span lang="en">Fire brigade</span></td><td><a href="tel:193">193</a></td></tr></table>
+</section>
+</main>
+<script>
+{
+const pt=document.getElementById('pt'),en=document.getElementById('en');
+/* Brazilian and Portuguese phones open in Portuguese, all others in English; ?lang=pt / ?lang=en in the link overrides it */
+const set=l=>{document.body.classList.toggle('en',l==='en');document.documentElement.lang=l==='en'?'en':'pt-BR';pt.setAttribute('aria-pressed',l==='pt');en.setAttribute('aria-pressed',l==='en')};
+const save=l=>{set(l);try{localStorage.setItem('kodu-lang',l)}catch(e){}};
+pt.onclick=()=>save('pt');en.onclick=()=>save('en');
+const q=new URLSearchParams(location.search).get('lang');let s=null;try{s=localStorage.getItem('kodu-lang')}catch(e){}
+set(q==='pt'||q==='en'?q:s||((navigator.language||'').toLowerCase().startsWith('pt')?'pt':'en'));
+const c=document.getElementById('copy');
+c.onclick=async()=>{const old=c.innerHTML,e=document.body.classList.contains('en');try{await navigator.clipboard.writeText('Rua Henrique Fausto Lancellotti, 6333 - Campo Belo, São Paulo - SP, 04625-005');c.textContent=e?'Copied':'Copiado'}catch(x){c.textContent=e?'Could not copy':'Não copiou'}setTimeout(()=>c.innerHTML=old,1800)};
+}
+</script>
+</body>
+</html>
